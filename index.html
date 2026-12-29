@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101113">
+  <meta name="format-detection" content="telephone=no">
+  <title>BOX 17 — Автосервис в Минске | Диагностика, ремонт и ТО</title>
+  <meta name="description" content="Демонстрационный сайт СТО BOX 17 в Минске. Выберите услугу, рассчитайте стоимость работ в BYN и попробуйте запись на ремонт.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BOX 17 — Автосервис в Минске">
+  <meta property="og:locale" content="ru_BY">
+  <meta property="og:description" content="Диагностика, ремонт и обслуживание автомобилей. Интерактивный пример сайта СТО.">
+  <link rel="canonical" href="https://matvey2006pl-ui.github.io/box17-demo/">
+  <meta property="og:url" content="https://matvey2006pl-ui.github.io/box17-demo/">
+  <meta property="og:image" content="https://matvey2006pl-ui.github.io/box17-demo/assets/car.webp">
+  <meta property="og:image:alt" content="Графитовый Porsche 911 в мастерской BOX 17">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/Oswald_700Bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+  <script defer src="forms.js"></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="icons" aria-hidden="true">
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="m6.8 2.8 2.4 4c.5.8.4 1.4-.2 2l-1.6 1.6a15 15 0 0 0 6.2 6.2l1.6-1.6c.6-.6 1.2-.7 2-.2l4 2.4c1.6 1-.2 4.8-3.1 4.6C11.3 21.3 2.7 12.7 2.2 5.9 2 3 5.8 1.2 6.8 2.8Z"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3v4m9-4v4M3 10h18m-14 4h1m4 0h1m4 0h.1M7 17h1m4 0h1"/></symbol>
+    <symbol id="calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8v3H8zm0 7h.1m3.9 0h.1m3.9 0h.1M8 17h.1m3.9 0h.1m3.9 0h.1"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></symbol>
+    <symbol id="bell" viewBox="0 0 24 24"><path d="M9 20q3 4 6 0M5 10a7 7 0 1 1 14 0c0 5 2 5 2 7H3c0-2 2-2 2-7Z"/></symbol>
+    <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5m-14-11h7m-3.5-3.5v7"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+  </svg>
+  <a class="skip" href="#content">Перейти к содержанию</a>
+  <header id="header">
+    <div class="wrap head">
+      <a class="logo" href="#top" aria-label="BOX 17 — в начало"><img src="assets/logo.svg" width="152" height="35" alt="BOX 17"></a>
+      <nav id="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a><a href="#prices">Цены</a><a href="#about">О сервисе</a><a href="#work">Наши работы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <a class="tel" href="#contacts"><svg class="icon"><use href="#phone"/></svg><span data-info="phone"></span></a>
+      <button class="btn small" data-book><span>Записаться</span><span class="long"> на ремонт</span></button>
+      <button id="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero" id="top" aria-label="Автосервис BOX 17">
+      <div class="hero-media">
+        <picture id="heroPic">
+          <source media="(max-width: 700px)" srcset="assets/car-small.webp">
+          <img src="assets/car.webp" fetchpriority="high" alt="Графитовый Porsche 911 в ремонтном боксе">
+        </picture>
+      </div>
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <div class="eyebrow"><i class="stripes"></i>СТО полного цикла</div>
+          <h1>Автосервис<br>в Минске<span class="dot">.</span></h1>
+          <p>Диагностика, ремонт и техническое обслуживание автомобилей. Согласуем стоимость до&nbsp;начала работ.</p>
+          <div class="actions">
+            <button class="btn primary" data-book><svg class="icon"><use href="#calendar"/></svg>Записаться на ремонт</button>
+            <a class="btn outline" href="#services">Посмотреть услуги<svg class="icon"><use href="#down"/></svg></a>
+          </div>
+        </div>
+        <div class="hero-foot">
+          <div class="meta"><a href="#contacts"><svg class="icon"><use href="#pin"/></svg><span data-info="address"></span></a>
+          <span><svg class="icon"><use href="#clock"/></svg><span data-info="hours"></span></span></div>
+          <div class="pager" role="group" aria-label="Фотографии сервиса">
+            <div class="count" aria-live="polite"><b id="slideNo">01</b><span class="track"></span>03</div>
+            <button class="round" data-slide="-1" aria-label="Предыдущий кадр"><svg class="icon"><use href="#prev"/></svg></button>
+            <button class="round" data-slide="1" aria-label="Следующий кадр"><svg class="icon"><use href="#next"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section wrap" id="services">
+      <div class="section-head"><h2>Наши услуги</h2><a href="#prices" class="text-action"><svg class="icon"><use href="#calc"/></svg>Рассчитать стоимость</a></div>
+      <div class="service-layout">
+        <div id="serviceList"></div>
+        <article class="service-card" id="serviceView" aria-live="polite">
+          <img id="serviceImage" src="assets/service0.webp" loading="lazy" alt="">
+          <div class="service-copy">
+            <h3 id="serviceName"></h3><p id="serviceText"></p>
+            <div class="facts"><strong id="servicePrice"></strong><span><svg class="icon"><use href="#clock"/></svg><span id="serviceTime"></span></span></div>
+            <button id="bookService" class="btn primary">Записаться на услугу</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="light" id="prices">
+      <div class="wrap section">
+        <div class="section-head"><h2>Стоимость работ</h2><span class="tag">Демо-цены</span></div>
+        <div class="calc-layout">
+          <div>
+            <h3>Ваш автомобиль</h3>
+            <div id="carPicker" class="grid"></div>
+            <div id="calcChoices"></div>
+          </div>
+          <aside class="estimate">
+            <h3>Предварительный расчёт</h3>
+            <div id="bill" aria-live="polite"></div>
+            <button class="btn primary" id="transfer">Перейти к записи</button>
+            <p class="note">Оценка учитывает категорию автомобиля и выбранные работы. Запчасти оплачиваются отдельно. Итог зависит от диагностики, состояния автомобиля и стоимости запчастей.</p>
+            <button id="resetCalc" class="under">Сбросить расчёт</button>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="about-grid"><img width="762" height="506" loading="lazy" src="assets/garage.webp" alt="Ремонтный зал с двумя подъёмниками и инструментами">
+        <div><div class="eyebrow"><i class="stripes"></i>О сервисе</div>
+          <h2>Мастерская<br><span data-info="brand"></span></h2>
+          <p>Начинаем с разговора. Вы рассказываете, когда появился стук или загорелась лампа на панели. Мастер проверяет автомобиль и показывает, что нашёл.</p>
+          <p>В смете отдельно указываем работы и запчасти. Если при разборке обнаружится другая проблема, сначала позвоним и согласуем изменения.</p>
+        </div>
+      </div>
+      <h3 class="process-title">Как проходит ремонт</h3>
+      <ol class="process">
+        <li>Оставляете заявку</li><li>Согласовываем время</li><li>Проводим диагностику</li><li>Согласовываем стоимость</li><li>Выполняем ремонт</li><li>Вы забираете автомобиль</li>
+      </ol>
+    </section>
+
+    <section id="work" class="wrap section divided">
+      <div class="section-head"><h2>Наши работы</h2><div class="filters" aria-label="Категории работ" role="group"></div></div>
+      <div class="projects"></div>
+      <p class="note">Примеры работ и изображения созданы для демонстрации.</p>
+    </section>
+    <section class="reviews light">
+      <div class="wrap section review-layout">
+        <div><h2>Отзывы</h2><p class="note">Демонстрационные отзывы</p></div>
+        <figure aria-live="polite"><blockquote></blockquote><figcaption></figcaption></figure>
+        <div class="pager">
+          <button class="round" data-review="-1" aria-label="Предыдущий отзыв"><svg class="icon"><use href="#prev"/></svg></button>
+          <button class="round" data-review="1" aria-label="Следующий отзыв"><svg class="icon"><use href="#next"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="reminder" id="reminder">
+      <div class="section wrap">
+        <h2>Мы напомним<br>о следующем ТО</h2>
+        <p>Выберите дату или интервал по регламенту вашего автомобиля. Посмотрите, как будет выглядеть напоминание.</p>
+        <button id="openReminder" class="btn primary"><svg class="icon"><use href="#bell"/></svg>Настроить напоминание</button>
+      </div>
+    </section>
+    <section class="wrap section faq">
+      <h2>Вопросы<br>и ответы</h2>
+      <div id="questions"></div>
+    </section>
+    <section id="contacts" class="graphite">
+      <div class="section wrap contact-layout">
+        <div><h2>Контакты</h2>
+          <p class="note">Демонстрационный режим. Адрес и контакты вымышлены. Мастерская не принимает заявки.</p>
+          <button class="btn primary" data-book><svg class="icon"><use href="#calendar"/></svg>Записаться на ремонт</button>
+        </div>
+        <div class="contact-details">
+          <div><span>Адрес</span><strong data-info="address"></strong></div>
+          <div><span>Режим работы</span><strong data-info="hours"></strong></div>
+          <div><span>Телефон</span><strong data-info="phone"></strong></div>
+          <div><span>Электронная почта</span><strong data-info="email"></strong></div>
+          <div class="messengers"><button class="under" data-channel="Telegram">Telegram</button><button class="under" data-channel="SMS">SMS</button><button class="under" data-channel="Электронная почта">Электронная почта</button></div>
+        </div>
+        <div id="map" hidden></div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap"><a class="logo" href="#top"><img src="assets/logo.svg" width="124" height="28" alt="BOX 17 — в начало"></a>
+    <nav aria-label="Внизу страницы"></nav><span class="tag">Демоверсия</span>
+  </footer>
+
+  <dialog id="galleryModal" aria-labelledby="galleryTitle">
+    <div class="modal-head"><h2 id="galleryTitle"></h2><button class="round" data-close aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div id="galleryBody"></div>
+  </dialog>
+  <dialog id="messageModal" aria-labelledby="messageTitle">
+    <div class="modal-head"><h2 id="messageTitle"></h2><button class="round" data-close aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div class="modal-body">
+      <p class="demo">Пример обращения. Отправка отключена.</p>
+      <label>Текст сообщения<textarea id="messageText" rows="4" maxlength="1500"></textarea></label>
+      <button id="copyMessage" class="btn primary">Скопировать текст</button>
+      <p id="copyStatus" role="status"></p>
+    </div>
+  </dialog>
+  <dialog id="booking" aria-labelledby="bookTitle">
+    <div class="modal-head"><h2 id="bookTitle">Запись на ремонт</h2><button class="round" data-close aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button></div>
+    <form id="requestForm" novalidate>
+      <div class="modal-body">
+        <div class="demo">Демоверсия. Используйте вымышленные данные. Заявка останется в браузере до закрытия формы.</div>
+        <div class="step-title"><h3 tabindex="-1" id="stepName"></h3><span id="stepCount"></span></div>
+        <progress value="1" max="5" aria-label="Этап записи"></progress>
+        <div class="step">
+          <div class="grid" id="bookPicker"></div>
+          <div class="grid">
+            <label>Год выпуска<input name="year" type="number" placeholder="2019" inputmode="numeric" min="1886" required></label>
+            <label>Тип двигателя<select name="engine" required><option value="">Выберите тип</option><option>Бензин</option><option>Дизель</option><option>Газ</option><option>Гибрид</option><option>Электро</option><option>Не знаю</option></select></label>
+            <label>Пробег, км<input name="mileage" type="number" inputmode="numeric" min="0" max="9999999" placeholder="85 000" required></label>
+            <label>VIN-код (необязательно)<input name="vin" placeholder="17 символов" autocapitalize="characters" maxlength="17" spellcheck="false"></label>
+          </div>
+        </div>
+        <div class="step" hidden>
+          <label class="check"><input type="checkbox" name="unknown" aria-describedby="workError">Не знаю причину неисправности</label>
+          <p class="error" id="workError" role="alert"></p>
+          <div id="bookChoices"></div>
+          <label>Описание неисправности<textarea rows="3" name="issue" maxlength="1200" placeholder="Что произошло и когда вы это заметили?"></textarea></label>
+          <label class="attach"><svg class="icon"><use href="#plus"/></svg>Прикрепить фотографии<input type="file" id="photos" multiple accept="image/png,image/jpeg,image/webp"></label>
+          <p class="note">До 4 фото JPEG, PNG или WebP. Каждое до 5 МБ и 50 Мп.</p>
+          <p class="error" role="alert" id="photoError"></p>
+          <div id="previews"></div>
+          <div class="subprice" aria-live="polite"></div>
+        </div>
+        <div class="step" hidden>
+          <label>Желаемая дата<input name="date" type="date" required></label>
+          <div class="grid">
+            <label>Удобное время<select name="time" required></select></label>
+            <label>Альтернативное время<select name="alternative"></select></label>
+          </div>
+          <p class="note" id="timeNote"></p>
+          <p class="demo">Время указано по Минску. Запись действительна только после подтверждения мастером.</p>
+        </div>
+        <div class="step" hidden>
+          <div class="grid">
+            <label>Имя<input name="customer" autocomplete="given-name" maxlength="60" placeholder="Алексей" required></label>
+            <label>Номер телефона<input name="phone" type="tel" autocomplete="tel" placeholder="+375 (__) ___-__-__" required></label>
+            <label>Как с вами связаться<select name="channel"><option>По телефону</option><option>Telegram</option><option>SMS</option></select></label>
+            <label>Telegram (необязательно)<input name="telegram" placeholder="@username" maxlength="33" autocapitalize="off"></label>
+          </div>
+          <p class="note">Если не укажете имя в Telegram, для связи будет использован номер телефона.</p>
+          <label class="check"><input name="consent" type="checkbox" required>Согласен на обработку персональных данных для оформления заявки</label>
+        </div>
+        <div class="step" hidden>
+          <div id="summary"></div>
+          <p class="demo">Окончательную цену и время согласует мастер. В демоверсии заявка не отправляется и время не бронируется.</p>
+        </div>
+        <p role="alert" class="error" id="requestError"></p>
+      </div>
+      <div class="modal-actions"><button type="button" class="btn outline" id="back">Назад</button><button class="btn primary" id="continue">Далее</button></div>
+    </form>
+    <div id="requestResult" class="result" hidden><svg class="icon"><use href="#check"/></svg><h3 tabindex="-1">Демо-заявка сформирована</h3><p>Заявка не отправлена. Время не забронировано. При реальной записи мастер свяжется с вами для подтверждения.</p><button class="btn primary" data-close>Готово</button></div>
+  </dialog>
+  <dialog id="remind" aria-labelledby="remindTitle">
+    <div class="modal-head"><h2 id="remindTitle">Напоминание о ТО</h2><button class="round" data-close aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button></div>
+    <form id="remindForm" novalidate>
+      <div class="modal-body">
+        <p class="demo">Демонстрация. Уведомления не отправляются.</p>
+        <div class="grid">
+          <label>Автомобиль<input name="vehicle" placeholder="Марка, модель, год" required maxlength="90"></label>
+          <label>Текущий пробег, км<input name="mileage" type="number" inputmode="numeric" min="0" max="9999999" required></label>
+          <label>Вид работ<select name="job"><option>Замена масла</option><option>Замена фильтров</option><option>Сезонная замена шин</option><option>Плановое ТО</option><option>Другие работы</option></select></label>
+          <label>Дата прошлого обслуживания<input name="last" type="date" required></label>
+          <label class="wide" hidden>Какие работы запланированы<input name="other" maxlength="90" disabled required></label>
+          <label>Интервал, месяцев<input name="interval" type="number" inputmode="numeric" min="1" max="120" placeholder="По регламенту"></label>
+          <label>Когда напомнить<input name="due" type="date" required></label>
+        </div>
+        <p class="note">Введите интервал по регламенту производителя или совету мастера. Можно выбрать дату вручную.</p>
+        <label>Способ уведомления<select name="channel"><option>Telegram</option><option>SMS</option><option>Электронная почта</option></select></label>
+        <label class="check"><input name="permission" type="checkbox">Хочу получать напоминания об обслуживании (необязательно)</label>
+        <div id="remindPreview" aria-live="polite" hidden></div>
+      </div>
+      <div class="modal-actions"><button class="btn primary">Показать напоминание</button></div>
+    </form>
+  </dialog>
+  <noscript>Для расчёта стоимости и записи включите JavaScript в браузере.</noscript>
+</body>
+</html>
